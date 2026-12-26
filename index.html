@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>واحة العرب · مشاوي على طريق مصر–إسكندرية الصحراوي</title>
+<meta name="description" content="واحة العرب: مشاوي على الفحم على طريق مصر–إسكندرية الصحراوي، الكيلو ١١٣، اتجاه إسكندرية.">
+<meta name="theme-color" content="#F7F1E6">
+<meta property="og:title" content="واحة العرب · مشاوي على طريق مصر–إسكندرية الصحراوي">
+<meta property="og:description" content="مشاوي على الفحم على طريق مصر–إسكندرية الصحراوي، الكيلو ١١٣، اتجاه إسكندرية.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E1B18'/%3E%3Ccircle cx='16' cy='17' r='7' fill='%23B4432A'/%3E%3Ccircle cx='16' cy='14' r='3' fill='%23F2B75C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name" id="brandName">واحة العرب</span>
+    </a>
+    <div class="topbar__call" id="headerCall"></div>
+  </div>
+  <nav class="nav" aria-label="أقسام الموقع">
+    <a href="#home">الرئيسية</a>
+    <a href="#menu">المنيو</a>
+    <a href="#place">المكان</a>
+    <a href="#contact">اتصل بينا</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="kicker" id="heroKicker">مشاوي على الفحم</p>
+      <h1 class="hero__title" id="heroTitle">واحة العرب</h1>
+      <p class="hero__tagline" id="heroTagline"></p>
+      <p class="hero__intro" id="heroIntro"></p>
+      <div class="hero__actions" id="heroActions"></div>
+      <p class="hero__place" id="heroPlace"></p>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="section__head">
+      <h2>المنيو</h2>
+      <p class="section__note" id="menuNote"></p>
+    </div>
+    <div class="menu" id="menuGrid"></div>
+  </section>
+
+  <section class="section section--alt" id="place">
+    <div class="section__head">
+      <h2>المكان</h2>
+    </div>
+    <div class="place">
+      <div class="card place__card">
+        <p class="place__km" id="placeKm"></p>
+        <p class="place__address" id="placeAddress"></p>
+        <p class="place__direction" id="placeDirection"></p>
+        <div id="placeAction"></div>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section__head">
+      <h2>اتصل بينا</h2>
+      <p class="section__note">أي بيانات تحت علامة «مؤقت» لسه بتتظبط.</p>
+    </div>
+    <div class="contact" id="contactGrid"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer__name" id="footerName">واحة العرب</p>
+  <p class="footer__line" id="footerLine"></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">الموقع محتاج JavaScript عشان يقرأ المحتوى من content.json.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
