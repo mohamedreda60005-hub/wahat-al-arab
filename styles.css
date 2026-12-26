@@ -123,28 +123,31 @@ a{color:inherit}
 /* ---------- hero ---------- */
 .hero{
   position:relative;overflow:hidden;
-  background:
-    linear-gradient(180deg,#241F1B 0%, #1E1B18 55%, #2A231D 100%);
+  background:#15120F;
   color:var(--cream);
+  display:flex;align-items:flex-end;
+  min-height:92vh;
+  min-height:92svh;
+  isolation:isolate;
 }
-.hero__glow{
-  position:absolute;inset:auto -20% -45% 50%;
-  width:120%;height:90%;
-  transform:translateX(-50%);
+.hero__media{position:absolute;inset:0;z-index:0}
+.hero__media img{
+  width:100%;height:100%;display:block;
+  object-fit:cover;
+  object-position:52% 40%;
+}
+.hero__scrim{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
   background:
-    radial-gradient(60% 60% at 50% 100%, rgba(180,67,42,.55) 0%, rgba(180,67,42,0) 70%),
-    radial-gradient(40% 40% at 20% 90%, rgba(242,183,92,.28) 0%, rgba(242,183,92,0) 70%);
-  pointer-events:none;
-}
-.hero::after{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  display:none;
+    linear-gradient(180deg, rgba(16,13,11,.10) 0%, rgba(16,13,11,.03) 22%, rgba(16,13,11,.30) 38%, rgba(16,13,11,.74) 52%, rgba(16,13,11,.93) 68%, rgba(16,13,11,.97) 100%);
 }
 .hero__inner{
-  position:relative;
-  max-width:1120px;margin:0 auto;
-  padding:52px 20px 64px;
+  position:relative;z-index:2;
+  width:100%;
+  max-width:1600px;margin:0 auto;
+  padding:28px 20px 34px;
 }
+.hero__content{max-width:640px;margin-inline-start:auto}
 .kicker{
   margin:0 0 10px;
   font-size:.86rem;font-weight:600;
@@ -156,7 +159,8 @@ a{color:inherit}
 }
 .hero__title{
   font-family:var(--head);font-weight:700;
-  font-size:clamp(2.6rem,11vw,4.6rem);
+  text-shadow:0 2px 22px rgba(0,0,0,.5);
+  font-size:clamp(2.3rem,10.5vw,3.2rem);
   line-height:1.15;
   margin:0 0 14px;
   letter-spacing:0;
@@ -169,15 +173,15 @@ a{color:inherit}
 }
 .hero__intro{
   max-width:46ch;
-  color:rgba(247,241,230,.82);
-  font-size:1rem;
+  color:rgba(247,241,230,.85);
+  font-size:.95rem;
   margin:0 0 26px;
 }
 .hero__actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
 .hero__place{
   margin:0;
   font-size:.92rem;
-  color:rgba(247,241,230,.7);
+  color:rgba(247,241,230,.72);
   display:flex;align-items:center;gap:8px;
 }
 .hero__place::before{
@@ -336,19 +340,28 @@ a{color:inherit}
 .toast.is-on{opacity:1;transform:translateY(0)}
 
 /* ---------- larger screens ---------- */
+@media (max-width:719px){
+  .hero{
+    min-height:620px;
+    min-height:max(620px, calc(100svh - 120px));
+  }
+  .hero__media img{object-position:52% 40%}
+  .kicker{display:none}
+  .hero__intro{
+    display:-webkit-box;
+    -webkit-line-clamp:3;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+}
+
 @media (min-width:720px){
   body{font-size:18px}
-  .hero::after{
-    display:block;
-    background:
-      radial-gradient(42% 58% at 22% 42%, rgba(180,67,42,.34) 0%, rgba(180,67,42,0) 72%),
-      repeating-linear-gradient(90deg, rgba(247,241,230,.085) 0 1px, transparent 1px 42px);
-    -webkit-mask-image:linear-gradient(to left, rgba(0,0,0,.15) 30%, rgba(0,0,0,1) 100%);
-    mask-image:linear-gradient(to left, rgba(0,0,0,.15) 30%, rgba(0,0,0,1) 100%);
-  }
   .topbar__inner{padding:14px 24px 10px}
   .nav{padding:0 20px 12px}
-  .hero__inner{padding:76px 24px 92px}
+  .hero{min-height:720px}
+  .hero__media img{object-position:50% 42%}
+  .hero__inner{padding:64px 40px 64px}
   .section{padding:72px 24px}
   .menu{grid-template-columns:repeat(2,1fr);gap:22px;align-items:start}
   .place{grid-template-columns:1.05fr .95fr;align-items:start}
@@ -356,7 +369,20 @@ a{color:inherit}
   .contact{grid-template-columns:repeat(2,1fr)}
 }
 @media (min-width:1024px){
-  .hero__inner{padding:96px 24px 110px}
+  .hero{min-height:680px}
+  .hero__inner{
+    padding:96px 48px 80px;
+    justify-content:flex-end;
+    display:flex;
+  }
+  .hero__content{max-width:min(520px,36vw);margin-inline-start:0}
+  .hero__scrim{
+    background:
+      linear-gradient(90deg, rgba(16,13,11,.95) 0%, rgba(16,13,11,.9) 22%, rgba(16,13,11,.64) 40%, rgba(16,13,11,.2) 58%, rgba(16,13,11,0) 72%),
+      linear-gradient(180deg, rgba(16,13,11,.4) 0%, rgba(16,13,11,0) 26%, rgba(16,13,11,.12) 70%, rgba(16,13,11,.55) 100%);
+  }
+  .hero__title{font-size:clamp(2.6rem,4.6vw,4.2rem)}
+  .hero__intro{font-size:1rem}
   .contact{grid-template-columns:repeat(3,1fr)}
 }
 

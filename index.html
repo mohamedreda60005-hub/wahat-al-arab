@@ -33,14 +33,22 @@
 
 <main id="main">
   <section class="hero" id="home">
-    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__media" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 719px)" srcset="hero-mobile.webp" type="image/webp">
+        <img src="hero-desktop.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__inner">
-      <p class="kicker" id="heroKicker">مشاوي على الفحم</p>
-      <h1 class="hero__title" id="heroTitle">واحة العرب</h1>
-      <p class="hero__tagline" id="heroTagline"></p>
-      <p class="hero__intro" id="heroIntro"></p>
-      <div class="hero__actions" id="heroActions"></div>
-      <p class="hero__place" id="heroPlace"></p>
+      <div class="hero__content">
+        <p class="kicker" id="heroKicker">مشاوي على الفحم</p>
+        <h1 class="hero__title" id="heroTitle">واحة العرب</h1>
+        <p class="hero__tagline" id="heroTagline"></p>
+        <p class="hero__intro" id="heroIntro"></p>
+        <div class="hero__actions" id="heroActions"></div>
+        <p class="hero__place" id="heroPlace"></p>
+      </div>
     </div>
   </section>
 
