@@ -57,6 +57,10 @@
       }
     ]
   },
+  "hero": {
+    "desktop": "hero-desktop.webp",
+    "mobile": "hero-mobile.webp"
+  },
   "photos": {
     "note": "صور المكان والأكل هتُضاف قريبًا",
     "items": []

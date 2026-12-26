@@ -82,6 +82,25 @@
     $('heroTagline').textContent = site.tagline || '';
     $('heroIntro').textContent = site.intro || '';
     $('heroPlace').textContent = location.short || location.address || '';
+    /* صورة الهيرو من content.json لو موجودة */
+    var hero = data.hero || {};
+    var heroImg = $('heroImg'), heroSrc = $('heroSource');
+    function imgType(p) {
+      if (/\.png$/i.test(p)) return 'image/png';
+      if (/\.jpe?g$/i.test(p)) return 'image/jpeg';
+      if (/\.webp$/i.test(p)) return 'image/webp';
+      return '';
+    }
+    if (heroImg && hero.desktop) {
+      heroImg.src = hero.desktop;
+      if (hero.focus) heroImg.style.objectPosition = hero.focus;
+    }
+    if (heroSrc && hero.mobile) {
+      heroSrc.setAttribute('srcset', hero.mobile);
+      var t = imgType(hero.mobile);
+      if (t) heroSrc.setAttribute('type', t); else heroSrc.removeAttribute('type');
+    }
+
     $('footerName').textContent = site.name || 'واحة العرب';
     $('footerLine').textContent = location.address || '';
 
