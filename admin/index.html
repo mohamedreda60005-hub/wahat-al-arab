@@ -313,6 +313,9 @@ label.fl{display:block;font-size:.86rem;font-weight:600;color:var(--soft);margin
   }
 
   function arError(e) {
+    var m = (e && e.message) || '';
+    if (m === 'image decode failed') return 'الصورة دي مش مقروءة. جرّب صورة تانية من الألبوم، أو صوّرها بكاميرا الموبايل على طول.';
+    if (m === 'compress failed') return 'مقدرتش أجهّز الصورة. جرّب صورة تانية.';
     var s = e && e.status;
     if (s === 401) return 'التوكن غلط أو منتهي. اعمل توكن جديد من GitHub والصقه هنا.';
     if (s === 403) return 'GitHub رفض الطلب. اتأكد إن التوكن متقيد بريبو wahat-al-arab وإن صلاحية Contents = Read and write.';
