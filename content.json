@@ -15,10 +15,8 @@
     "maps_url": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%20%D8%A7%D9%84%D9%83%D9%8A%D9%84%D9%88%20113"
   },
   "contact": {
-    "phone": null,
-    "phone_note": "رقم الطلبات هيُضاف قريبًا",
-    "hours": null,
-    "hours_note": "مواعيد العمل هتُضاف قريبًا",
+    "phone": "01002222327",
+    "hours": "من ١١ صباحًا إلى ٣ صباحًا",
     "social": [],
     "social_note": "حسابات السوشيال ميديا هتُضاف قريبًا"
   },
