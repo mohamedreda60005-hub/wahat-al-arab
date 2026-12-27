@@ -17,8 +17,16 @@
   "contact": {
     "phone": "01002222327",
     "hours": "من ١١ صباحًا إلى ٣ صباحًا",
-    "social": [],
-    "social_note": "حسابات السوشيال ميديا هتُضاف قريبًا"
+    "social": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/share/1CgsAvCSFQ/?mibextid=wwXIfr"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@wahet_alarab"
+      }
+    ]
   },
   "menu": {
     "note": "الأسعار هتُضاف قريبًا. الأطباق اللي تحت هي اللي معروف إن المطعم بيقدمها.",
